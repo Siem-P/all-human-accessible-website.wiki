@@ -5,11 +5,11 @@ In deze kleine inhoudsopgave zijn de fases van de dev-lifecycle te vinden. Deze 
 
 * [Analyseren](https://github.com/Siem-P/all-human-accessible-website/wiki/Analyseren)
 
-* Ontwerpen
+* [Ontwerpen](https://github.com/Siem-P/all-human-accessible-website/wiki/Ontwerpen)
 
-* Bouwen
+* [Bouwen](https://github.com/Siem-P/all-human-accessible-website/wiki/Bouwen)
 
-* Integreren
+* [Integreren](https://github.com/Siem-P/all-human-accessible-website/wiki/Integreren)
 
-* Testen
+* [Testen](https://github.com/Siem-P/all-human-accessible-website/wiki/Testen)
 
