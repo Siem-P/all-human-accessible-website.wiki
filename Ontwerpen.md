@@ -14,4 +14,4 @@ Meteen ben ik aan de slag gegaan met het bouwen van de footer. Hoewel de footer 
 Het belangrijkste is dat er een footer aanwezig is op de website met belangrijke info.
 
 
-![image](https://user-images.githubusercontent.com/64197688/200195054-fd000f30-63c4-4948-84c6-58dd1ccc813e.png)
+![image](https://user-images.githubusercontent.com/64197688/200195135-c2c20dec-1565-4c77-af5b-cb6f12157d2a.png)
