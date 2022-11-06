@@ -1,3 +1,4 @@
+# Start sprint-03
 In sprint-2 hebben we aan het eind een sprintreview gehad met de opdrachtgever Vervoerregio Amsterdam. De websites van alle leden zijn bekeken en feedback daarop gekregen. We waren begonnen met enkele user stories, maar die zijn nu concreter en opverdeelt in kleine user stories.
 
 Feedback die ik heb gekregen op mijn website tijdens de sprintreview:
@@ -12,6 +13,7 @@ Een belangrijke tip:
 - Zorg dat je eigen website ook aan de AA rating voldoet. 
 Dit punt gaan we behandelen in deze sprint.
 
+###
 In deze sprint ben ik aan de slag gegaan met de volgende user story:
 > "Als bezoeker van de tool wil ik contactinformatie kunnen achterhalen over wie de eigenaar/maker van deze tool is."
 
