@@ -21,3 +21,12 @@ Ook heb ik een Lighthouse test gedaan op mijn website. Deze tool is handig voor 
 
 Volgens de Lighthouse test op toegankelijkheid moet ik nog wel even kijken naar mijn Focus management, tabben door de pagina's en gebruik van toetsenbord.
 
+Een Lighthouse fout die ik kreeg was "Image elements do not have [alt] attributes" 
+
+<img src="https://user-images.githubusercontent.com/64197688/207708523-824763ee-771c-4b6f-923d-4956e45b32ce.png" width="400px">
+
+Er mistte een [alt] attribuut voor het logo van Vervoerregio Amsterdam. Dit heb ik verholpen door een alt toe te voegen.
+
+<img src="https://user-images.githubusercontent.com/64197688/207709062-5b1cb693-2371-487e-9362-00c6875a7cd1.png">
+
+
