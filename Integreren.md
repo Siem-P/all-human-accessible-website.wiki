@@ -1,7 +1,7 @@
 # Integratie
 
 De integratie van mijn website verloopt via Github pages onder de link: <br>
-[siemva.student.fdnd.nl](siemva.student.fdnd.nl). 
+[siemva2.student.fdnd.nl](siemva2.student.fdnd.nl). 
 
 Ik heb de link hetzelfde gehouden, omdat het makkelijker is om de nieuwste website op dezelfde link te houden.
 
